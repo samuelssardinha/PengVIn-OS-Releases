@@ -10,7 +10,7 @@ O ZIP contém o USB Creator **1.0 · R6.2** para as duas plataformas. Para baixa
 
 Use o DDD seguido do número como aparece no WhatsApp. A R6.2 preserva os oito ou nove dígitos que você informar. Se você já tem acesso, use os mesmos dígitos do cadastro aprovado.
 
-O envio para celulares com oito dígitos também exige a correção da Central TEST. Durante a transição, aguarde o [site](https://pengvinos.com.br/) oferecer a R6.2 para solicitar o código nesse formato.
+A Central TEST aceita os dois formatos. Se o botão de envio ficar desativado com um número de oito dígitos, confira se o cabeçalho mostra **1.0 · R6.2**. Baixe a versão atual no [site do PengVIn OS](https://pengvinos.com.br/).
 
 ## Já guardou o sistema neste computador?
 
