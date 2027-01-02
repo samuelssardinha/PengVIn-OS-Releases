@@ -1,10 +1,10 @@
 # PengVIn USB Creator
 
-[**Baixar o Creator portátil para Windows 11 e Linux x64**](https://github.com/samuelssardinha/PengVIn-OS-Releases/releases/download/creator-rc08-central-r4-test/PengVIn-USB-Creator-1.0.0-rc.8.lab.2-TEST-Central-1-r4-portatil.zip) · ZIP de 30,27 MB
+[**Baixar o Creator portátil para Windows 11 e Linux x64**](https://github.com/samuelssardinha/PengVIn-OS-Releases/releases/download/creator-rc08-central-r6-test/PengVIn-USB-Creator-1.0.0-rc.8.lab.2-TEST-Central-1-r6.1-portatil.zip) · ZIP de 30,83 MB
 
-[Versão RC08 TEST Central R4, assinatura e SHA-256](https://github.com/samuelssardinha/PengVIn-OS-Releases/releases/tag/creator-rc08-central-r4-test)
+[Creator R6.1 · RC08 TEST · Assinatura e SHA-256](https://github.com/samuelssardinha/PengVIn-OS-Releases/releases/tag/creator-rc08-central-r6-test)
 
-O download público contém os dois aplicativos portáteis. O PengVIn OS e suas atualizações continuam em testes privados. O download pelo WhatsApp está em homologação e exige participação no piloto. Quem já tem um pacote `.pvusb` compatível pode usar **Escolher arquivo local**. Esse caminho não ativa as atualizações pela internet.
+O ZIP contém o USB Creator **1.0 · R6.1** para as duas plataformas. Para baixar o PengVIn OS e receber atualizações pelo programa de testes, confirme seu WhatsApp no aplicativo. Quem já tem um pacote `.pvusb` compatível pode usar **Escolher arquivo local**. Esse caminho não ativa as atualizações pela internet.
 
 ## Já guardou o sistema neste computador?
 
@@ -16,11 +16,12 @@ Ao abrir, o Creator exibe o pacote compatível mais recente que passou pela veri
 
 1. Extraia o ZIP no computador, fora do pendrive de destino.
 2. Abra `Windows/PengVIn-USB-Creator.exe` no Windows ou `Linux/PengVIn-USB-Creator` no Linux. No Linux, habilite a permissão de execução se necessário.
-3. No piloto, conecte o pendrive e clique em **Baixar a versão TEST** ou **Verificar versão**. Selecione o pendrive, informe um apelido e seu WhatsApp com DDD. Clique em **Receber código pelo WhatsApp**.
-4. Digite os seis números no Creator em até cinco minutos. Confirme e aguarde a verificação.
-5. Confira o pendrive selecionado e o espaço que deseja usar. **A instalação apaga todos os dados do pendrive.** Faça uma cópia antes de confirmar.
+3. Conecte o pendrive e clique em **Baixar a versão TEST** ou **Verificar versão**. Selecione o pendrive e informe seu apelido ou nome e o WhatsApp com DDD. Clique em **Receber código pelo WhatsApp**, confira os dados e solicite o envio.
+4. Digite o código de seis números no Creator em até cinco minutos. Só depois da confirmação a Central registra o pedido. Se já tiver aprovação, seu acesso será reconhecido.
+5. Acompanhe o pedido no aplicativo. Se não houver decisão em 24 horas, a Central aprovará o pedido com a Beta padrão. Após a aprovação, o Creator oferece a versão autorizada para você.
+6. Confira o pendrive selecionado e o espaço que deseja usar. **A instalação apaga todos os dados do pendrive.** Faça uma cópia antes de confirmar.
 
-A Central recebe o apelido, o telefone e um identificador do pendrive. O TextMeBot processa o envio do código. O pendrive guarda o apelido para a saudação e uma autorização de leitura para as atualizações TEST. Proteja o pendrive e suas cópias.
+A Central usa o nome ou apelido, o telefone e informações do pendrive e do aplicativo para verificar o acesso. Na instalação pelo fluxo online, o pendrive guarda o apelido e uma autorização para as atualizações TEST. Proteja o pendrive e suas cópias.
 
 O arquivo `LEIA-ME.md` dentro do ZIP contém os requisitos e as instruções de uso. Os avisos das bibliotecas estão na pasta `Terceiros`.
 
