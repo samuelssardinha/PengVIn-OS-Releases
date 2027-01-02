@@ -1,10 +1,16 @@
 # PengVIn USB Creator
 
-[**Baixar o Creator portátil para Windows 11 e Linux x64**](https://github.com/samuelssardinha/PengVIn-OS-Releases/releases/download/creator-rc08-central-r6-test/PengVIn-USB-Creator-1.0.0-rc.8.lab.2-TEST-Central-1-r6.1-portatil.zip) · ZIP de 30,83 MB
+[**Baixar o Creator portátil para Windows 11 e Linux x64**](https://github.com/samuelssardinha/PengVIn-OS-Releases/releases/download/creator-rc08-central-r6.2-test/PengVIn-USB-Creator-1.0.0-rc.8.lab.2-TEST-Central-1-r6.2-portatil.zip) · ZIP de 30,83 MB
 
-[Creator R6.1 · RC08 TEST · Assinatura e SHA-256](https://github.com/samuelssardinha/PengVIn-OS-Releases/releases/tag/creator-rc08-central-r6-test)
+[Creator R6.2 · RC08 TEST · Assinatura e SHA-256](https://github.com/samuelssardinha/PengVIn-OS-Releases/releases/tag/creator-rc08-central-r6.2-test)
 
-O ZIP contém o USB Creator **1.0 · R6.1** para as duas plataformas. Para baixar o PengVIn OS e receber atualizações pelo programa de testes, confirme seu WhatsApp no aplicativo. Quem já tem um pacote `.pvusb` compatível pode usar **Escolher arquivo local**. Esse caminho não ativa as atualizações pela internet.
+O ZIP contém o USB Creator **1.0 · R6.2** para as duas plataformas. Para baixar o PengVIn OS e receber atualizações pelo programa de testes, confirme seu WhatsApp no aplicativo. Quem já tem um pacote `.pvusb` compatível pode usar **Escolher arquivo local**. Esse caminho não ativa as atualizações pela internet.
+
+## WhatsApp com oito ou nove dígitos
+
+Use o DDD seguido do número como aparece no WhatsApp. A R6.2 preserva os oito ou nove dígitos que você informar. Se você já tem acesso, use os mesmos dígitos do cadastro aprovado.
+
+O envio para celulares com oito dígitos também exige a correção da Central TEST. Durante a transição, aguarde o [site](https://pengvinos.com.br/) oferecer a R6.2 para solicitar o código nesse formato.
 
 ## Já guardou o sistema neste computador?
 
